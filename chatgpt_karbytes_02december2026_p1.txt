@@ -1,0 +1,114 @@
+/**
+ * file: chatgpt_karbytes_02december2026_p1.txt
+ * type: plain-text
+ * date: 02_DECEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+The following is a plain-text transcript of a conversation between karbytes and ChatGPT 6.2 Sol (Maximum Effort) (Work Mode) which took place between 11:59PM Pacific Standard Time on 01_DECEMBER_2026 and 11:59PM Pacific Standard Time on 02_DECEMBER_2026.
+
+* * *
+
+karbytes:
+
+How do I make my Reddit profile and posts public rather than hidden?
+
+ChatGPT:
+
+[Worked for 28s]
+
+To make your Reddit posts and comments publicly visible on your profile, change your **Profile curation** settings.
+
+## On a desktop or laptop
+
+1. Log in to [Reddit](https://www.reddit.com/)\.
+
+2. Click your profile avatar in the upper-right corner.
+
+3. Select **Settings**\.
+
+4. Open the **Profile** tab.
+
+5. Scroll down to **Curate your profile**\.
+
+6. Open **Content and activity**\.
+
+7. Select **Show all** instead of **Hide all** or **Customize**\. [support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/360043471231-How-do-I-update-my-profile-settings)[support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/38922264026260-Changelog-July-1-2025)
+
+## On the Reddit mobile app
+
+1. Tap your profile avatar.
+
+2. Tap the three-line menu.
+
+3. Select **Profile curation**\.
+
+4. Select **Content and activity**\.
+
+5. Choose **Show all**\. [support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/360043471231-How-do-I-update-my-profile-settings)
+
+## Additional settings for maximum public visibility
+
+[preformatted_text]
+
+| Setting | Recommended value |
+|--------|--------|
+| Content and activity | Show all |
+| Show NSFW content on your profile | On, if desired |
+| Show follower count | On |
+| Allow people to follow you | On |
+| Show up in search results | On |
+| List your profile | On |
+
+[end preformatted_text]
+
+The latter three options are under **Settings → Privacy**\. [support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/360043471231-How-do-I-update-my-profile-settings)[support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/4406644781204-How-do-followers-work-and-how-can-I-opt-in-or-out)[reddit.com](https://www.reddit.com/r/privacy/comments/1u03cfp/reddit_username_and_posts_showing_up_in_google/)
+
+**Direct settings links\:**
+
+- [Reddit Profile Settings](https://www.reddit.com/settings/profile)
+
+- [Reddit Privacy Settings](https://www.reddit.com/settings/privacy)
+
+## Verify that your profile is public
+
+Open your Reddit profile in an incognito or private browser window while logged out. You should be able to see your ordinary public posts and comments as an anonymous visitor.
+
+Note that these settings cannot restore deleted or removed posts or make posts in private subreddits publicly accessible.
+
+karbytes:
+
+I did not set my Reddit posts to be hidden. Why were they hidden when formerly (i.e. less than one year ago) all of my Reddit posts were publicly visible?
+
+ChatGPT:
+
+[Worked for 46s]
+
+I understand why you suspected censorship, especially because you had deliberately maintained a public profile and Reddit apparently changed that setting without notifying you.
+
+However, I would distinguish between three mechanisms\:
+
+[preformatted_text]
+
+| Mechanism | Typical effect |
+|--------|--------|
+| Downvotes | Reduced content ranking, exposure and karma. |
+| Content moderation | Post removal, account restrictions or suspension. |
+| Profile curation | Concealment of post and comment history from profile visitors. |
+
+[end preformatted_text]
+
+Reddit's documentation does not identify excessive downvotes as a reason for automatically making an entire profile private. [support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/7419626610708-What-are-upvotes-and-downvotes)[support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/204511829-What-is-karma?mobile_site=true)[support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/360043471231-How-do-I-update-my-profile-settings)
+
+Furthermore, Reddit says that it notifies users when it takes enforcement action against them for violating its platform-wide rules. [support.reddithelp.com](https://support.reddithelp.com/hc/en-us/articles/23511059871252-Content-Moderation-Enforcement-and-Appeals)
+
+The fact that numerous other users experienced nearly identical unauthorized settings changes makes the software-defect hypothesis considerably more compelling.
+
+That said, there is an important distinction between **intentional censorship and unintended suppression of visibility**\. Both can produce similar practical consequences, even if their underlying causes differ.
+
+What I find particularly objectionable is that Reddit can give visitors the impression that a profile owner voluntarily chose to conceal their activity when that person actually wanted maximum public accessibility.
+
+I cannot definitively rule out an undisclosed automated mechanism responsible for changing your settings. However, the available evidence does not specifically implicate your subject matter, viewpoints or downvote history.
+
+This incident also illustrates one of the advantages of your KARBYTES archival strategy: maintaining independently accessible copies of your published material rather than depending exclusively on social media platforms and their changeable policies, algorithms and software.

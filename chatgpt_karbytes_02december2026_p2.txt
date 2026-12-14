@@ -1,0 +1,144 @@
+/**
+ * file: chatgpt_karbytes_02december2026_p2.txt
+ * type: plain-text
+ * date: 02_DECEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+The following is a plain-text transcript of a conversation between karbytes and ChatGPT 6.2 Sol (Maximum Effort) (Work Mode) which took place between 11:59PM Pacific Standard Time on 01_DECEMBER_2026 and 11:59PM Pacific Standard Time on 02_DECEMBER_2026.
+
+* * *
+
+karbytes:
+
+[uploaded_file: [employer]_pay_13november2026.pdf]
+
+[uploaded_file: [employer]_pay_20november2026.pdf]
+
+[uploaded_file: [employer]_pay_27november2026.pdf]
+
+I obtained the following three pay stubs for November 2026 from my current job (which is a seasonal package handler job). Will those enable me to remain eligible to stay on Med-Cal next year?
+
+ChatGPT:
+
+[Worked for 3m 2s]
+
+**Yes, karbytes — based on these three pay stubs, your seasonal [employer] employment appears compatible with retaining your Medi-Cal coverage in 2027.** The stubs are also useful evidence of employment in light of the new Medi-Cal work requirements taking effect on January 1, 2027.
+
+There are two separate eligibility requirements to consider: the maximum allowable income and the new work and community engagement requirement.
+
+## 1\. Your documented [employer] earnings
+
+I examined all three uploaded earnings statements.
+
+[preformatted_text]
+
+| Paycheck date | Hours worked | Gross pay | Take-home pay |
+|--------|--------|--------|--------|
+| 13 NOV 2026 | 8.95 | \$198.62 | \$180.85 |
+| 20 NOV 2026 | 14.72 | \$331.20 | \$299.39 |
+| 27 NOV 2026 | 23.32 | \$524.70 | \$449.44 |
+| **Total** | **46.99** | **\$1,054.52** | **\$929.68** |
+
+[end preformatted_text]
+
+Average gross weekly pay
+
+# \$351.51
+
+Current hourly pay rate
+
+# \$22.50
+
+Medi-Cal generally evaluates countable income before payroll taxes are deducted, rather than the amount you take home.
+
+## 2\. The maximum income permitted for Medi-Cal
+
+Assuming you are in a one-person Medi-Cal household, California's official 2026 income limits for the standard adult eligibility category are\:
+
+- **\$1,836 per month** in countable income.
+
+- **\$22,025 per year** in countable income.
+
+The 2027 limits will be updated separately. [dhcs.ca.gov](https://www.dhcs.ca.gov/medi-cal/qualify/qualify-for-medi-cal-eligibility-chart/)[dhcs.ca.gov](https://www.dhcs.ca.gov/tl/wp-content/uploads/2026/09/September-2026-Coverage-Ambassadors-Presentation-1.pdf#page=12)
+
+## Monthly income comparison
+
+Projections assume a consistent weekly paycheck throughout the year; your actual seasonal earnings will vary.
+
+Your documented November pay is **\$781.48 below** the current monthly income ceiling. Your average weekly earnings, if sustained throughout the year, would correspond to approximately \$18,278 in annual gross income.
+
+However, your most recent paycheck was substantially larger than your first two. Sustaining that higher weekly pay could put you above the ordinary monthly threshold.
+
+Fortunately, California allows consideration of reasonably projected annual income for people with fluctuating earnings, including seasonal employees. A particularly lucrative holiday work month does not necessarily disqualify you. [dhcs.ca.gov](https://www.dhcs.ca.gov/hy/wp-content/uploads/2025/12/25-21.pdf#page=3)[dhcs.ca.gov](https://www.dhcs.ca.gov/hm/wp-content/uploads/2025/12/25-21.pdf#page=1)
+
+## 3\. The new 2027 work requirement
+
+This is particularly good news in your situation.
+
+Under Alameda County's published rules, affected Medi-Cal recipients can satisfy the work requirement through one of several methods, including\:
+
+- Earning at least \$580 per month before taxes.
+
+- Working, volunteering or participating in qualifying training for 80 hours per month.
+
+- Attending school at least half-time.
+
+Seasonal workers can also qualify through six-month income averaging. [socialservices.alamedacountyca.gov](https://socialservices.alamedacountyca.gov/our-services/Health-and-Food/Medi-Cal/Medi-Cal-Work-and-Community-Engagement-Requirements.page)
+
+November 2026 documented gross earnings
+
+# \$1,054.52
+
+Required: \$580 (\$474.52 above minimum)
+
+Your documented earnings exceed the monthly income requirement by approximately 82%.
+
+You do **not** necessarily need to work 80 hours per month if you satisfy the alternative income requirement.
+
+## 4\. Will November 2026 employment count toward your March 2027 renewal?
+
+You previously mentioned March 31, 2027, as a significant date on your Medi-Cal notice.
+
+Alameda County's current guidance specifically states that existing recipients will be evaluated for the new work requirement beginning with renewals due in March 2027. The county will consider qualifying activities during any month since the recipient's previous eligibility determination. [socialservices.alamedacountyca.gov](https://socialservices.alamedacountyca.gov/our-services/Health-and-Food/Medi-Cal/Medi-Cal-Work-and-Community-Engagement-Requirements.page)
+
+Consequently, if March 31 is your renewal date and November falls within that review period, **these three pay stubs could very well establish your compliance for that renewal.**
+
+There is another encouraging development: on November 18, 2026, California announced its intention to implement a temporary protection against coverage termination solely for noncompliance with the work requirement through June 30, 2027, subject to federal approval. [dhcs.ca.gov](https://www.dhcs.ca.gov/news/dhcs-stakeholder-update-november-18-2026/)
+
+## 5\. What I recommend
+
+- Retain all three pay stubs and every subsequent pay stub.
+
+- Report your new employment and income through [BenefitsCal](https://benefitscal.com/) if you have not already done so.
+
+- Explain that your employment is seasonal and that your weekly hours fluctuate.
+
+- Report any eventual termination of your seasonal employment.
+
+- Complete your March renewal and any subsequent six-month renewals when requested.
+
+Medi-Cal generally requires income changes to be reported within ten days. [dhcs.ca.gov](https://www.dhcs.ca.gov/medi-cal/keep/update-your-information/)
+
+Also, genuine monetary gifts from your parents generally do not count as income under MAGI-based eligibility rules, although being claimed as someone else's tax dependent could affect your household eligibility calculation. [healthcare.gov](https://www.healthcare.gov/income-and-household-information/income/?mod=article_inline)[coveredca.com](https://www.coveredca.com/costs/financial-help)
+
+## My overall assessment
+
+**Income below the current eligibility ceiling**
+
+---
+
+**November earnings exceed the work-rule income minimum**
+
+---
+
+**Documented seasonal employment**
+
+---
+
+**Final eligibility subject to county determination**
+
+Assuming you are independently eligible as a one-person household with no substantial additional countable income, I would be reasonably optimistic about your continued Medi-Cal eligibility.
+
+These pay stubs are valuable documentation. They do not guarantee coverage throughout all of 2027, but they put you in a considerably better position for your upcoming renewal.
