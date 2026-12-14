@@ -41,3 +41,5 @@ karbytes:
 Generate a list of HTML paragraph elements (with exactly one line of space between them) in an in-conversation text area (which I can copy-paste from) such that each of those paragraph elements encapsulates a full-URL hyperlink pointing to exactly one currently existing file inside of the public @karlinarayberinger GitHub repository named KARLINA_OBJECT_extension_pack_84. Generate exactly one of such paragraph elements for each unique file in that GitHub repository. Also, use the hyperlink coloring conventions specified in the following web page to color each of those hyperlinks:
 
 https://karlinaobject.wordpress.com/public_domain/
+
+Also, list those hyperlinks in the order their respective files appear inside of the aforementioned GitHub repository.
