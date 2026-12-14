@@ -1,0 +1,67 @@
+/**
+ * file: journal_karbytes_05december2026_p0.txt
+ * type: plain-text
+ * date: 05_DECEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+The following video was transcribed by ChatGPT 6.2 Sol Work Mode at Maximum Effort Level on 05_DECEMBER_2026...
+
+relevant_file: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_05december2026_p0.txt
+
+relevant_file: https://karbytesforlifeblog.wordpress.com/static_block_multiverse_model_of_reality/
+
+relevant_file: https://karlinaobject.wordpress.com/multiverse/
+
+relevant_file: https://karbytesforlifeblog.wordpress.com/about_karbytes/
+
+relevant_file: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/unlisted_web_page_chatgpt_karbytes_30november2026_a0.html
+
+transcribed_video: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_04december2026_p0.mp4
+
+video_transcription:
+
+Alright, today is 04 December 2026 at approximately 2:17 PM Pacific Standard Time, and I'm in the middle of making a video which I'm just going to use for gaining the transcript and discarding the visual audio data in order to save data size.
+
+And as I am going about trying to optimize my use of data storage in terms of M-DISC disk space and space on GitHub servers and on Internet Archive servers, which is what powers the Wayback Machine, to save every web-hosted file of the web-hosted file collection named karbytes, I have to also contend with the fact that I deal with limits involving ChatGPT usage, especially now that I've switched from using GPT 6.1 Sol to 6.2.
+
+And I notice it goes into a lot more comprehensive depth when I ask it to analyze a file, but it does eat up quite a bit of credits.
+
+And to make a long story short, I have pretty much spent almost all the money I have to the point that I only have a wiggle room or an epsilon in my bank account of less than $10 by the end of the day or for most of the time when I'm really just trying to max out my quality of life and get as much done as I can in as little time and as little hassle as possible.
+
+And that involves trying my best to rely on myself as much as I can and not asking for help unless I think it's really necessary. And even then I'm reluctant to ask for help because I question if anything is necessary.
+
+And I was joking with myself earlier today that everything in nature ultimately is just entertainment for nature's sake from different perspectives, that some perspectives are really fucked up while other perspectives are very wholesome, or that's how it seems according to what I currently believe or what I believed for a while.
+
+Now I'm at a point where I question so much more of what I used to believe and currently believe.
+
+And I've been thinking about causality and the nature of time and the idea of a block universe, either a growing block universe or a static block universe, or using the word universe, uh, replacing the word universe with multiverse, because I kind of came up with my own specific terms in karbytes for universe, multiverse, static block, and growing block.
+
+Usually I use multiverse instead of universe because a multiverse is a set of parallel and/or overlapping universes, and a universe, in my definition, isn't necessarily a meta-universe, like what I think typically most dictionaries define a universe as.
+
+So most—I think most dictionaries define a universe as a massively multiplayer online game environment, which looks like one environment, but each player has its own local copy, but it shows other players in it, so it's effectively being in a common space. That's what I think a meta-universe is.
+
+But an actual universe is just a solipsistic simulation that is projected by one information-processing agent or node of intelligence that has its own localized perspective, its own sense of space-time from a particular set of coordinates that are finite, at least for an interval that's measured.
+
+And measurement could go on for an indefinitely long time, so it's questionable whether that can go on for a finite or infinite amount of time.
+
+I was talking to myself earlier, or talking with ChatGPT earlier, about my goals for immortality, etcetera, and I still haven't given up on that.
+
+I'm just trying my best to enjoy this period where the only development I'm working on is relegated to a single repository which is basically only going to be temporarily public before I set it to archive and take its contents and make it into canon KARBYTES content.
+
+This allows me to draft things, but in a public way, so the public can see every step or every commit that I make to every file in the informationcrystals GitHub repository named projects while projects is available.
+
+And then I reset the name to something else. Usually I append projects to some date at which it's finalized, and then I archive it and set it to private and create a new projects repository which is public, and it's the only public repository on the informationcrystals GitHub account.
+
+And that's solely for drafting new canon KARBYTES material before it becomes canon. And then, when it's canon, it's nice and polished, and I minimize the number of commits on Karlina Ray Beringer GitHub account.
+
+Karlina Ray Beringer GitHub account is the official canon KARBYTES GitHub account, but with it there's a mirror account that I also own, the named karbytessupporter.
+
+So basically it forks every repo of the canon KARBYTES from Karlina Ray Beringer to karbytessupporter, and that's just for extra redundancy and for the sake of testing out what interaction between GitHub accounts is like, all under my control, with as minimal moving parts as possible.
+
+So I want to have a maximally complex and maximally simple model of reality that I can contain, understand, and control.
+
+And I'm trying not to impose limits on myself, and I question everything.
+
+

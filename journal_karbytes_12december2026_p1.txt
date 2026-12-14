@@ -1,0 +1,59 @@
+/**
+ * file: journal_karbytes_12december2026_p1.txt
+ * type: plain-text
+ * date: 12_DECEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+The following video was transcribed by ChatGPT 6.3 Astra Work Mode at Maximum Effort Level on 12_DECEMBER_2026...
+
+relevant_file: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_11december2026_p0.txt
+
+relevant_file: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/unlisted_web_page_journal_karbytes_12december2026_a1.html
+
+relevant_file: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_journal_karbytes_11november2026_a0.html
+
+relevant_file: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/unlisted_web_page_chatgpt_karbytes_30november2026_a0.html
+
+relevant_file: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/unlisted_web_page_mdisc_karbytes2026_10.html
+
+relevant_file: https://karbytesforlifeblog.wordpress.com/journal_karbytes_21june2026/
+
+relevant_file: https://karbytesforlifeblog.wordpress.com/chatgpt_karbytes_10may2025/
+
+transcribed_video: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_09december2026_p0.mp4
+
+video_transcription:
+
+All right. Now it is eleven eleven a.m. Pacific Standard Time on oh nine December two thousand twenty-six, and I’m localized to the Burrow.
+
+Drinking a nice green tea latte and looking at the beautiful environment.
+
+And there’s something I wanted to say.
+
+Recently, I created a bunch of videos and uploaded them to Information Crystals GitHub account, to the projects GitHub repository, which is the only public repository on that account.
+
+And what I did was delete those videos because they didn’t really meet quality standards for the fourth disc of KARBYTES and beyond.
+
+The first three discs of KARBYTES were about setting up KARBYTES for the rest of its existence.
+
+And now that Refinement is complete, KARBYTES Refinement, KARBYTES Coherence is beginning to be drafted, or has already been drafted to some extent, but I’m not going to make it canon KARBYTES until after New Year’s, the transition between the year two thousand twenty-six and two thousand twenty-seven.
+
+So it’s a nice clean break between years.
+
+So anyway, what I wanted to say is, by the time I copy over all the files from projects into the Karlina Ray Beringer GitHub, uh, repository named Karlina Object Extended Pack eighty-four, which doesn’t exist yet, all the history about the commits involved in creating those files originally is going to disappear.
+
+So the only commits you’ll see in the new permanent GitHub repository in the canon KARBYTES account, which is Karlina Ray Beringer, is just the uploading of those files after they’ve been finalized, and then whatever changes I make to the repository thereafter.
+
+But you won’t see the history of how there was deleted videos in the projects repo, unless I clone that repo, which I talked about doing in one of the deleted videos, but decided not to go through with that because I like keeping it nice and clean and kind of encapsulating the drafting details and all the commits involved in that away from the canon KARBYTES activity, so it’s a clean break.
+
+And all that scratch work and brainstorming and fluff doesn’t make it to the canon KARBYTES side, ’cause it takes up a lot of data, and it takes a lot of time for ChatGPT to process those videos, and it costs a lot of money for ChatGPT to process those videos because I use ChatGPT six point two Sol Work Mode at maximum effort level.
+
+And each video eats up at least what looks like fifty credits, and ten dollars buys me two hundred and fifty credits.
+
+So, if I have a lot of videos, like eight videos, that’s a lot of credits.
+
+So now I don’t have to worry about accumulating a bunch of crap in video format unless it really pertains to my ideals and my standards.
+
+So I’m trying to keep it high quality for now on, or at least with the new and improved next chapters of KARBYTES.

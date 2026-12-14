@@ -1,0 +1,43 @@
+/**
+ * file: journal_karbytes_08december2026_p0.txt
+ * type: plain-text
+ * date: 12_DECEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+// Errata pertaining to the folder of KARBYTES named karbytes2026_10 (within the third finalized M_DISC of KARBYTES (which is named karbytes_refinement and also karbytes2026_10...
+
+//-------------------------
+// 08_DECEMBER_2026:
+//-------------------------
+
+In the web page at the following Uniform Resource Locator, karbytes accidentally copy-pasted its own input message as ChatGPT's final output message in the respective conversation transcript:
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/unlisted_web_page_chatgpt_karbytes_01december2026_a0.html
+
+ChatGPT's final output message for that conversation should have been the following:
+
+Check-in received, karbytes. You’re at The Burrow in front of your Ubuntu laptop, within five minutes of 2:22 a.m. PST on December 1, 2026.
+
+//-------------------------
+// 12_DECEMBER_2026:
+//-------------------------
+
+In the web page at the following Uniform Resource Locator, karbytes noticed that the folder name karbytes2026_9 instead of karbytes2026_10 was used in the zip files preamble in the paragraph denoting the exact number of zip files in that folder (which is 40 for karbytes2026_10):
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/unlisted_web_page_mdisc_karbytes2026_10.html
+
+* * *
+
+In the web page at the following Uniform Resource Locator, karbytes noticed that the hyperlink whose visible content is karbytes_social_media_posts.txt in the preamble above the social media post log points to the file named karbytes_social_media_posts.txt in the wrong GitHub repository (which was the KARLINA_OBJECT_extension_pack_82 GitHub repository instead of the KARLINA_OBJECT_extension_pack_83 GitHub repository):
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/unlisted_web_page_karbytes_social_media_posts_koep83.html
+
+Also, the hyperlink whose visible content is raw_github_files_directory_KARLINA_OBJECT_extension_pack_82 refers to the KARBYTES micro-directory surface web page (which should have been raw_github_files_directory_KARLINA_OBJECT_extension_pack_83 instead).
+
+* * *
+
+In the web page at the following Uniform Resource Locator, karbytes noticed that the hyperlink whose visible content is "this web page" (excluding quotation marks) in the preamble above the raw GitHub repository file full-URL hyperlinks points to the wrong KARBYTES micro-directory surface web page (which should have been raw_github_files_directory_KARLINA_OBJECT_extension_pack_83 instead of raw_github_files_directory_KARLINA_OBJECT_extension_pack_82):
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/

@@ -1,0 +1,15 @@
+/**
+ * file: journal_karbytes_02december2026_p1.txt
+ * type: plain-text
+ * date: 02_DECEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+https://raw.githubusercontent.com/informationcrystals/projects/main/chatgpt_karbytes_02december2026_p1.txt
+
+https://raw.githubusercontent.com/informationcrystals/projects/main/chatgpt_karbytes_02december2026_p2.txt
+
+https://raw.githubusercontent.com/informationcrystals/projects/main/chatgpt_karbytes_02december2026_p3.txt
+
+https://raw.githubusercontent.com/informationcrystals/projects/main/journal_karbytes_02december2026_p1.txt

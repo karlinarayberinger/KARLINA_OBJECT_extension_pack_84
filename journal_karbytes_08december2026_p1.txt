@@ -1,0 +1,47 @@
+/**
+ * file: journal_karbytes_08december2026_p1.txt
+ * type: plain-text
+ * date: 08_DECEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+[preformatted_text]
+
+// KARBYTES Personal Playlist for the Evening of 08_DECEMBER_2026...
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[0]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_53/main/blacklodge_Ang%CE%B5ls_R%CE%B5fin%CE%B5ry_%28C21H23NO5_MiX%29_2006.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[1]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_50/main/express_the_truth_beyond_humanize_1991.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[2]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_28/main/protection_racket_by_napalm_death_released_2012_downloaded_via_cobalt_tools_by_karbytes_on_17january2025.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[3]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_50/main/a_moment_of_clarity_by_death_1999.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[4]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_51/main/the_animal_statue_into_oblivion_2010.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[5]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_44/main/chaos_by_pervertum_released_1995_downloaded_by_karbytes_24june2025.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[6]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_44/main/for_a_glory_of_all_evil_spirits_rise_for_victory_by_mastiphal_released_1996_downloaded_by_karbytes_24june2025.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[7]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_28/main/left_hand_path_by_entombed_released_1990_downloaded_via_cobalt_tools_by_karbytes_on_17january2025.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[8]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_44/main/kingdom_of_shadows_by_crimson_moon_downloaded_by_karbytes_24june2025.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[9]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_57/main/vulkan_grit_the_immaculate_shape_of_the_worm_2025.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[10]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_17/main/am_i_god_calben_2022_downloaded_by_karbytes_on_26june2024.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[11]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_44/main/altars_of_forest_by_ahriman_released_1997_downloaded_by_karbytes_24june2025.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[12]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_67/main/within_the_dark_mind_immortal_2002.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[13]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_49/main/grotesque_incantation_1990.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[14]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_65/main/sermon_of_mockery_pyrexia_1993.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[15]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_50/main/tsjuder_throne_of_the_goat_1997_to_2017.mp4
+
+KARBYTES.journal_karbytes_08december2026_p1.relevant_KARBYTES_files[16]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_56/main/zephyrous_the_frozen_path_of_timeless_wisdom_and_trance_1994.mp4
+
+[end preformatted_text]

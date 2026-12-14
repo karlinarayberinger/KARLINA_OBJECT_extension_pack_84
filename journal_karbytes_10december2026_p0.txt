@@ -1,0 +1,51 @@
+/**
+ * file: journal_karbytes_10december2026_p0.txt
+ * type: plain-text
+ * date: 10_DECEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+Let N be exactly one particular natural number.
+
+(By definition, N is 1 added to itself N times (if and only if N is larger than 1)).
+
+(By definition, N is 1 if N is not a sum of multiple ones).
+
+N occurring one time is 1 multiplied by N.
+
+N occurring zero times 0 multiplied by N (or simply zero).
+
+N divided by itself is 1 (implying that exactly one instance of N fits inside of N).
+
+N multiplied by 0 implies the non-occurrence of N inside of some number-storing space.
+
+1 divided by N implies the existence of exactly N equally sized partitions of some number-storing space whose starting size is exactly one (and each of the N partitions is exactly (1/N) large).
+
+If N is replaced by a larger natural number than N named N_prime, then (1/N) is consequentially replaced by a proportionally smaller rational number than (1/N) named (1/N)_prime.
+
+As successive N_prime values grow larger (but never reach infinity in size), corresponding (1/N)_prime values grow smaller (but never reach zero in size).
+
+Based on this logic, it seems "intuitive" (to me) that (1/infinity) = 0 and (1/0) = infinity. I'm not sure if that is correct.
+
+(Limit of y = f(x) = (1/x) as x approaches positive infinity while x is larger than zero is zero).
+
+(Limit of y = f(x) = (1/x) as x approaches nevative infinity while x is smaller than zero is zero).
+
+(Limit of y = f(x) = (1/x) as x approaches 0 while x is larger than zero is positive infinity).
+
+(Limit of y = f(x) = (1/x) as x approaches 0 while x is smaller than zero is negative infinity).
+
+Why is "division by zero" supposedly impossible?
+
+Why is infinity supposedly not a number while 0 is supposedly a number (given that zero and infinity each seem to occupy zero space)?
+
+Actually, all numbers seem to occupy zero space while those numbers are classified as purely noumenal.
+
+Finite numbers which exist as definite physical quantities of something (which is ultimately energy inside of some bounded interval of space-time (or at least computational memory)) seem to occupy a non-zero amount of space as phenomena while also simultaneously occupying zero space as their noumenal counterparts.
+
+I'll feed this journal entry to ChatGPT 6.2 Sol Work Mode (Max Effort) to see what that agent has to say about these topics...
+
+
+
+
