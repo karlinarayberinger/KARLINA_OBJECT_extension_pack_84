@@ -22,7 +22,7 @@ file_6: karbytes_wayback_machine_saves_precision_batches-main.zip // 0.79 megaby
 
 file_7: karbytes_basement_57-main.zip // 45.68 megabytes
 
-file_8: KARLINA_OBJECT_extension_pack_84-main.zip // 708.52 megabytes
+file_8: KARLINA_OBJECT_extension_pack_84-main.zip // 730.24 megabytes
 
 file_9: KARBYTES_BLOG_APPS_github_hosted_website-main.zip // 68.93 megabytes
 
@@ -42,6 +42,6 @@ file_15: KARBYTES_SOFTWARE_ENGINEERING_PORTFOLIO-main.zip // 286.09 megabytes
 
 Total number of files: 16
 
-Total folder size: 1989.40 megabytes
+Total folder size: 2011.12 megabytes
 
 --------------------------------
