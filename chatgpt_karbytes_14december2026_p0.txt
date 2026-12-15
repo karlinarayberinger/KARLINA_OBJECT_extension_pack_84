@@ -563,3 +563,11 @@ Direct retrieval of the rendered GitHub Pages websites was unsuccessful from my 
 The only modification I would recommend is changing the aforementioned reference from `extension_pack_83` to `extension_pack_84`, assuming your intention is to maintain repository-local URL consistency.
 
 Otherwise, the micro-directory passes the source-level audit in its entirety.
+
+//-------------
+
+karbytes:
+
+The discrepancy you noticed with the KARLINA_OBJECT_extension_pack_84 copy of the (KARLINA_OBJECT_extension_pack_83 original) file named unlisted_web_page_mdisc_karbytes2026_10.html being paired with the live web rendering of that file in the KARLINA_OBJECT_extension_pack_83 GitHub repository is actually intentional by me. 
+
+That is because the finalized version of the folder of KARBYTES named karbytes2026_10 encompasses the finalized version of the KARLINA_OBJECT_extension_pack_83 GitHub repository but does not encompass any version of the KARLINA_OBJECT_extension_pack_84 GitHub repository. Basically, the folder of KARBYTES named karbytes2026_10 encompasses all of the content which is burned to the third (non-redundant discs only) M_DISC of the entire KARBYTES file collection. Meanwhile, the folder of KARBYTES named karbytes2027_0 encompasses the KARLINA_OBJECT_extension_pack_84 GitHub repository and whatever canon KARBYTES micro-directories are assigned by karbytes to be complementary to KARLINA_OBJECT_extension_pack_84 in the fourth (non-redundant discs only) M_DISC of the entire KARBYTES file collection.
