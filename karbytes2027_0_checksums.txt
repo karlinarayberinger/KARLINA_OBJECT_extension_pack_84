@@ -6,9 +6,9 @@ This Python program prints the SHA-256 checksum of each file inside of a particu
 
 Directory: karbytes2027_0
 
-file_0: KARBYTES_ULTIMATE_ARCHIVE-main_14december2026.zip // SHA-256: 76a5bfbb8aaf7dccc9cb15a60303d6a0915259f00845fb7d7cecb19103c3eca7
+file_0: KARBYTES_ULTIMATE_ARCHIVE-main_14december2026.zip // SHA-256: 84a98ed8568f3c714d9f05dfb05ce3d157c075643e1f2cf471f11c29e30b2c56
 
-file_1: karbytes_wayback_machine_saves_precision_batches_extension_2-main_14december2026.zip // SHA-256: b1ee38f7e9d6c6a9002951617552cfa6a6413f3fa95519cfae7691924fa88b71
+file_1: karbytes_wayback_machine_saves_precision_batches_extension_2-main_14december2026.zip // SHA-256: 13683bddf2279e40121fa4fd2aadb8aa3afeaaf210522a4a93eff07ee0db8e04
 
 file_2: KARLINA_OBJECT_APPS-main.zip // SHA-256: ef6c27b9ff75bc56b23e881d1766791827fad78e2f0fbc62e0f89bf02c50db3c
 
@@ -22,7 +22,7 @@ file_6: karbytes_wayback_machine_saves_precision_batches-main.zip // SHA-256: fc
 
 file_7: karbytes_basement_57-main.zip // SHA-256: 878f61610d54739bc55ff9c369ba7344a5be3523c84d30bcbc1ca2dd58c6b4bd
 
-file_8: KARLINA_OBJECT_extension_pack_84-main.zip // SHA-256: a945a1e8335ce3db04f703e71b9b0571084d9d79806967b804abefbea31053b2
+file_8: KARLINA_OBJECT_extension_pack_84-main.zip // SHA-256: 3364bfc8e282b5385e7a61ba746d6de1e10658a8bf6839dbeea82511d43fc143
 
 file_9: KARBYTES_BLOG_APPS_github_hosted_website-main.zip // SHA-256: 8444386ea8ba6819723a94f9c735fb5a547dda5e80fb4a46d4ac94bf93a253b4
 
