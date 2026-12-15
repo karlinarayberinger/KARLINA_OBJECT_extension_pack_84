@@ -391,3 +391,175 @@ Finally, identify any discrepancies you notice while fulfilling this request.
 (This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
 
 //-------------
+
+ChatGPT:
+
+[Worked for 5m 1s]
+
+# KARLINA_OBJECT_extension_pack_84 — Hyperlink Audit
+
+**Audit date:** 14_DECEMBER_2026
+
+**Overall result:** All 159 raw GitHub file hyperlinks are correct. I identified one potentially unintended repository reference among the 17 `(*)` hyperlinks.
+
+## 1. Raw GitHub file hyperlink verification
+
+I retrieved the current repository file inventory and compared it against the HTML source code of the [micro-directory web page](https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/).
+
+[preformatted_text]
+
+| Verification criterion | Result |
+|---|---:|
+| Total repository files | 159 |
+| Total raw file hyperlinks | 159 |
+| Unique raw file hyperlinks | 159 |
+| Correct hyperlink destinations | 159 |
+| Correct visible full-URL text | 159 |
+| Missing files | 0 |
+| Duplicate raw hyperlinks | 0 |
+| Incorrect raw hyperlink destinations | 0 |
+| Incorrectly ordered hyperlinks | 0 |
+| Extraneous raw hyperlinks | 0 |
+
+[end preformatted_text]
+
+**PASS — 100% correspondence.**
+
+Every raw hyperlink's `href` attribute matches the corresponding download URL supplied by GitHub's repository API. Every visible raw URL also matches its respective `href` attribute.
+
+The hyperlinks appear in exactly the same order as the repository files.
+
+## 2. Asterisk hyperlink verification
+
+I identified exactly **17 hyperlinks** whose visible text is `(*)`.
+
+[preformatted_text]
+
+| Corresponding file | Result |
+|---|---|
+| `index.html` | ✅ Correct |
+| `unlisted_web_page_chatgpt_karbytes_11december2026_a0.html` | ✅ Correct |
+| `unlisted_web_page_chatgpt_karbytes_11december2026_a1.html` | ✅ Correct |
+| `unlisted_web_page_chatgpt_karbytes_14december2026_a0.html` | ✅ Correct |
+| `unlisted_web_page_journal_karbytes_05december2026_a0.html` | ✅ Correct |
+| `unlisted_web_page_journal_karbytes_10december2026_a0.html` | ✅ Correct |
+| `unlisted_web_page_journal_karbytes_12december2026_a0.html` | ✅ Correct |
+| `unlisted_web_page_journal_karbytes_12december2026_a1.html` | ✅ Correct |
+| `unlisted_web_page_journal_karbytes_13december2026_a0.html` | ✅ Correct |
+| `unlisted_web_page_journal_karbytes_13december2026_a1.html` | ✅ Correct |
+| `unlisted_web_page_karbytes_social_media_posts_koep84.html` | ✅ Correct |
+| `unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_0.html` | ✅ Correct |
+| `unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_1.html` | ✅ Correct |
+| `unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_2.html` | ✅ Correct |
+| `unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_index.html` | ✅ Correct |
+| `unlisted_web_page_mdisc_karbytes2026_10.html` | ⚠️ Repository discrepancy |
+| `unlisted_web_page_mdisc_karbytes2027_0.html` | ✅ Correct |
+
+[end preformatted_text]
+
+Every file whose name begins with `unlisted_web_page_` has an accompanying `(*)` hyperlink.
+
+## 3. Identified discrepancy
+
+The discrepancy occurs on **line 350** of [index.html](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/blob/main/index.html#L350).
+
+**Affected file**
+
+[preformatted_text]
+
+```text
+unlisted_web_page_mdisc_karbytes2026_10.html
+```
+
+[end preformatted_text]
+
+**Current asterisk hyperlink destination**
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/unlisted_web_page_mdisc_karbytes2026_10.html
+
+**Expected destination for consistency with KOEP84**
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/unlisted_web_page_mdisc_karbytes2026_10.html
+
+The existing hyperlink references extension pack **83** instead of extension pack **84**.
+
+### An important qualification
+
+I independently examined the corresponding files in both repositories and discovered that they are byte-for-byte identical.
+
+[preformatted_text]
+
+| Property | KOEP83 | KOEP84 |
+|---|---:|---:|
+| File exists | Yes | Yes |
+| File size | 83,105 bytes | 83,105 bytes |
+| Git blob SHA-1 matches | Yes | Yes |
+
+[end preformatted_text]
+
+Both files have the following Git blob SHA-1 identifier.
+
+[preformatted_text]
+
+```text
+090df5bdd2d95a7cf063c863d7a425526e275c27
+```
+
+[end preformatted_text]
+
+Consequently, the existing hyperlink references identical source content. The discrepancy concerns repository provenance and URL consistency.
+
+If you intended to reference the KOEP84 copy, the corrected paragraph element is as follows.
+
+[preformatted_text]
+
+```html
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_mdisc_karbytes2026_10.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_mdisc_karbytes2026_10.html</a><a style="background: #00ff00;color: #000000" href="https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/unlisted_web_page_mdisc_karbytes2026_10.html" target="_blank" rel="noopener">(*)</a></p>
+```
+
+[end preformatted_text]
+
+## 4. Verification of the four @karbytessupporter hyperlinks
+
+I paid particular attention to the four asterisk hyperlinks referencing the @karbytessupporter GitHub Pages websites because they lead outside of the KOEP84 repository.
+
+I compared each corresponding KOEP84 HTML file against the `index.html` file in its respective @karbytessupporter repository.
+
+[preformatted_text]
+
+| Web page | File size | Byte-for-byte identical |
+|---|---:|---|
+| Precision batches extension 0 | 56,353 bytes | ✅ Yes |
+| Precision batches extension 1 | 117,053 bytes | ✅ Yes |
+| Precision batches extension 2 | 2,781 bytes | ✅ Yes |
+| Precision batches index | 235,687 bytes | ✅ Yes |
+
+[end preformatted_text]
+
+All four Git blob SHA-1 comparisons matched exactly.
+
+**There are no apparent discrepancies among those four hyperlinks.**
+
+## 5. Verification limitations
+
+I successfully retrieved and examined the repository inventory and the complete HTML source of the micro-directory. I also confirmed that the corresponding [GitHub Pages build and deployment](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/actions/runs/49431065548) completed successfully.
+
+Direct retrieval of the rendered GitHub Pages websites was unsuccessful from my environment. Accordingly, this audit establishes hyperlink correctness through source-code inspection, repository metadata, file existence, and content-hash comparisons. I could not independently confirm an HTTP success response from every deployed destination.
+
+## 6. Final assessment
+
+- **159/159** raw file hyperlinks are correct.
+
+- **159/159** repository files are represented.
+
+- **159/159** raw hyperlinks are correctly ordered.
+
+- **17/17** expected asterisk hyperlinks are present.
+
+- **16/17** asterisk hyperlinks have unambiguous destination correspondence.
+
+- **1/17** asterisk hyperlinks references a different repository containing identical source content.
+
+The only modification I would recommend is changing the aforementioned reference from `extension_pack_83` to `extension_pack_84`, assuming your intention is to maintain repository-local URL consistency.
+
+Otherwise, the micro-directory passes the source-level audit in its entirety.
