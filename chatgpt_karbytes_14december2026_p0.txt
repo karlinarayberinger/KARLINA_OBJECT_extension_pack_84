@@ -1286,4 +1286,10 @@ Its historical significance becomes especially apparent when considered alongsid
 
 karbytes:
 
-Beautiful result! I especially appreciate how surprisingly efficient GPT-6.3 Astra at Medium Effort level is compared to that same model at Maximum Effort level. I read that, for "everyday purposes" (especially pertaining to work), ChatGPT users prefer using GPT-6.3 Astra at Medium Effort. I prefer to use GPT-6.3 Astra at Medium Effort for most KARBYTES-related purposes except for MP4 analysis (which I usually employ the latest ChatGPT model of at Maximum Effort level; especially GPT-6.3 Astra now that it has the remarkable feature of being able to see and hear visual and audio phenomena in movies "in real time" unlike prior ChatGPT models).
+Beautiful result! I especially appreciate how surprisingly efficient GPT-6.3 Astra at Medium Effort level is compared to that same model at Maximum Effort level. I read that, for "everyday purposes" (especially pertaining to work), ChatGPT users prefer using GPT-6.3 Astra at Medium Effort. I prefer to use GPT-6.3 Astra at Medium Effort for most KARBYTES-related purposes except for MP4 analysis (which I usually employ the latest ChatGPT model of at Maximum Effort level for; especially GPT-6.3 Astra now that it has the remarkable feature of being able to see and hear visual and audio phenomena in movies "in real time" unlike prior ChatGPT models).
+
+Compare and contrast the usage token consumption for similar tasks performed by GPT-6.3 Astra at Medium Effort level and by GPT-6.3 Astra at Maximum Effort level.
+
+Also, describe in further detail what is different about GPT-6.3 Astra's ability to process MP4 files (particularly as an end user of those files perceiving changing visual and audio content during media file playtime) verses previous ChatGPT models.
+
+//-------------
