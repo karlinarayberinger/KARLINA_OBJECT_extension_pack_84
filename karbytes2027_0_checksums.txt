@@ -6,9 +6,9 @@ This Python program prints the SHA-256 checksum of each file inside of a particu
 
 Directory: karbytes2027_0
 
-file_0: karbytes_wayback_machine_saves_precision_batches_extension_2-main_01december2026.zip // SHA-256: 2ac6914c49f6dadb94cd179eadfbaa53c67df29366e97b89051c4e91400ee8e2
+file_0: KARBYTES_ULTIMATE_ARCHIVE-main_14december2026.zip // SHA-256: 76a5bfbb8aaf7dccc9cb15a60303d6a0915259f00845fb7d7cecb19103c3eca7
 
-file_1: KARBYTES_ULTIMATE_ARCHIVE-main_01december2026.zip // SHA-256: 53abea1008c883806f493459fe6e6308d85d9ad8a87494d07d822ac08d96f64b
+file_1: karbytes_wayback_machine_saves_precision_batches_extension_2-main_14december2026.zip // SHA-256: b1ee38f7e9d6c6a9002951617552cfa6a6413f3fa95519cfae7691924fa88b71
 
 file_2: KARLINA_OBJECT_APPS-main.zip // SHA-256: ef6c27b9ff75bc56b23e881d1766791827fad78e2f0fbc62e0f89bf02c50db3c
 
@@ -22,22 +22,24 @@ file_6: karbytes_wayback_machine_saves_precision_batches-main.zip // SHA-256: fc
 
 file_7: karbytes_basement_57-main.zip // SHA-256: 878f61610d54739bc55ff9c369ba7344a5be3523c84d30bcbc1ca2dd58c6b4bd
 
-file_8: KARBYTES_BLOG_APPS_github_hosted_website-main.zip // SHA-256: 8444386ea8ba6819723a94f9c735fb5a547dda5e80fb4a46d4ac94bf93a253b4
+file_8: KARLINA_OBJECT_extension_pack_84-main.zip // SHA-256: f7e64f2cbb3aff5ec86ec2ddf1873a394d034ade27fed2b6cfa5b2ddcb45959b
 
-file_9: KARBYTES_FOR_LIFE_BLOG-main.zip // SHA-256: 182d069e6f26f9b66d0ce1e0aa759dd1f25443762d3684567b56298dd48da6b1
+file_9: KARBYTES_BLOG_APPS_github_hosted_website-main.zip // SHA-256: 8444386ea8ba6819723a94f9c735fb5a547dda5e80fb4a46d4ac94bf93a253b4
 
-file_10: karbytes_dark_websites-main.zip // SHA-256: e7040d2be96177060074883447a0f4f44b7cef4f4614ae33e676b498002d2c90
+file_10: KARBYTES_FOR_LIFE_BLOG-main.zip // SHA-256: 182d069e6f26f9b66d0ce1e0aa759dd1f25443762d3684567b56298dd48da6b1
 
-file_11: karbytes_test_github_hosted_website-main.zip // SHA-256: c45fbb2f50d30430efcc1c0529d53c23b3a50ac7558a876efc349e448fc03017
+file_11: karbytes_dark_websites-main.zip // SHA-256: e7040d2be96177060074883447a0f4f44b7cef4f4614ae33e676b498002d2c90
 
-file_12: karbytes_wayback_machine_saves_precision_batches_extension_0-main.zip // SHA-256: 379887ca019a596d98b331af87fee872728da33a6c7a75888e5cdc041eef6c0b
+file_12: karbytes_test_github_hosted_website-main.zip // SHA-256: c45fbb2f50d30430efcc1c0529d53c23b3a50ac7558a876efc349e448fc03017
 
-file_13: KARBYTES_BLOG_APPS-main.zip // SHA-256: f3d8d63f7e96a14e1ef5cf54f10c6dc79ef8459c71766bae43667cf2fe2111a2
+file_13: karbytes_wayback_machine_saves_precision_batches_extension_0-main.zip // SHA-256: 379887ca019a596d98b331af87fee872728da33a6c7a75888e5cdc041eef6c0b
 
-file_14: KARBYTES_SOFTWARE_ENGINEERING_PORTFOLIO-main.zip // SHA-256: e9fb9e2402065c05d52ac5219be0eebff96b92f412371cb45941d5a1a7c50d04
+file_14: KARBYTES_BLOG_APPS-main.zip // SHA-256: f3d8d63f7e96a14e1ef5cf54f10c6dc79ef8459c71766bae43667cf2fe2111a2
+
+file_15: KARBYTES_SOFTWARE_ENGINEERING_PORTFOLIO-main.zip // SHA-256: e9fb9e2402065c05d52ac5219be0eebff96b92f412371cb45941d5a1a7c50d04
 
 --------------------------------
 
-Total number of files processed: 15
+Total number of files processed: 16
 
 --------------------------------
