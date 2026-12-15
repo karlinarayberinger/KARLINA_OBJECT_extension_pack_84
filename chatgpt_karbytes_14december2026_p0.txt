@@ -43,3 +43,337 @@ Generate a list of HTML paragraph elements (with exactly one line of space betwe
 https://karlinaobject.wordpress.com/public_domain/
 
 Also, list those hyperlinks in the order their respective files appear inside of the aforementioned GitHub repository.
+
+//-------------
+
+ChatGPT:
+
+[Worked for 51s]
+
+Verified all 159 unique files in KARLINA_OBJECT_extension_pack_84, preserving GitHub’s listing order and exactly one blank line between paragraphs.
+
+Following the PUBLIC_DOMAIN coloring conventions, 34 code files have green text and 125 media files have orange text, all on black backgrounds.
+
+[preformatted_text]
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/KARBYTES_FOR_LIFE_BLOG.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/KARBYTES_FOR_LIFE_BLOG.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/KARBYTES_ULTIMATE_ARCHIVE_home_page.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/KARBYTES_ULTIMATE_ARCHIVE_home_page.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/KARLINA_OBJECT.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/KARLINA_OBJECT.html</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/LICENSE" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/LICENSE</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/absolute_chaos_necromaniac_torture_2025.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/absolute_chaos_necromaniac_torture_2025.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/baby_crying_sound_effect_one_hour_2022_%5Babridged_to_six_minutes%5D.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/baby_crying_sound_effect_one_hour_2022_%5Babridged_to_six_minutes%5D.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/bathroom_disinfectant_07december2026.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/bathroom_disinfectant_07december2026.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_generated_image_canon_karbytes_first_three_discs_30november2026.png" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_generated_image_canon_karbytes_first_three_discs_30november2026.png</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_generated_image_green_hypercube_black_background_11may2026.png" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_generated_image_green_hypercube_black_background_11may2026.png</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_02december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_02december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_02december2026_p1.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_02december2026_p1.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_02december2026_p2.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_02december2026_p2.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_02december2026_p3.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_02december2026_p3.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_03december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_03december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_03november2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_03november2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_04december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_04december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_05december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_05december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_06december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_06december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_06december2026_p1.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_06december2026_p1.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_09november2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_09november2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_11december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_11december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_14december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_14december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_19october2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_19october2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_19october2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_11december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_19october2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_11december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_21october2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_11december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_21october2026_a0_detailed_essay_%5Bgenerated_by_chatgpt_11december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_23october2026_a1_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_23october2026_a1_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_30july2026_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_30july2026_detailed_essay_%5Bgenerated_by_chatgpt_10december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/drain_clog_dissolver_07december2026.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/drain_clog_dissolver_07december2026.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/drums_karbytes_13december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/drums_karbytes_13december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/drums_karbytes_13december2026_p1.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/drums_karbytes_13december2026_p1.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/github_karbytes_profile_pinned_repositories_14december2026.png" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/github_karbytes_profile_pinned_repositories_14december2026.png</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/github_karbytessupporter_profile_pinned_repositories_14december2026.png" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/github_karbytessupporter_profile_pinned_repositories_14december2026.png</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/index.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/index.html</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_02december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_02december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_02december2026_p1.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_02december2026_p1.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_05december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_05december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_06december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_06december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_06december2026_p1.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_06december2026_p1.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_08december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_08december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_08december2026_p1.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_08december2026_p1.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_10december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_10december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_11december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_11december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_12december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_12december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_12december2026_p1.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_12december2026_p1.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_12december2026_p2.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_12december2026_p2.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_13december2026_p0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_13december2026_p0.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_13december2026_p1.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_13december2026_p1.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes2026_10_checksums.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes2026_10_checksums.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes2026_10_contents.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes2026_10_contents.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes2027_0_checksums.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes2027_0_checksums.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes2027_0_contents.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes2027_0_contents.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_enters_onion_server_room_20june2026_p0_report_%5Bgenerated_by_chatgpt_12december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_enters_onion_server_room_20june2026_p0_report_%5Bgenerated_by_chatgpt_12december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_first_negative_space_trophy_of_winter_2026.png" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_first_negative_space_trophy_of_winter_2026.png</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_for_life_blog_updates.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_for_life_blog_updates.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_05december2026_p1.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_05december2026_p1.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_05december2026_p2.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_05december2026_p2.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_05december2026_p3.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_05december2026_p3.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p1.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p1.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p2.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p2.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p3.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p3.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p4.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_07december2026_p4.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_09december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_09december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_13december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_13december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_selfie_05december2026_p0.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_selfie_05december2026_p0.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_social_media_posts.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_social_media_posts.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_04december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_04december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_06december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_06december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_07december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_07december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_07december2026_p1.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_07december2026_p1.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_10december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_10december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_12december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_12december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_12december2026_p0_report_%5Bgenerated_by_chatgpt_12december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_12december2026_p0_report_%5Bgenerated_by_chatgpt_12december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_19june2026_p2_report_%5Bgenerated_by_chatgpt_12december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_19june2026_p2_report_%5Bgenerated_by_chatgpt_12december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_ultimate_archive_updates.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_ultimate_archive_updates.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karlina_object_updates.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karlina_object_updates.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/mdisc_karbytes2026_10.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/mdisc_karbytes2026_10.txt</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/mdisc_karbytes2027_0.txt" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/mdisc_karbytes2027_0.txt</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/new_macro-directory_page_0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/new_macro-directory_page_0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/new_macro-directory_page_1.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/new_macro-directory_page_1.html</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/nymphetamine_cradle_of_filth_2004.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/nymphetamine_cradle_of_filth_2004.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/obs_studio_recording_karbytes_10december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/obs_studio_recording_karbytes_10december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/obs_studio_recording_karbytes_10december2026_p1.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/obs_studio_recording_karbytes_10december2026_p1.mp4</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/print_folder_checksums.py" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/print_folder_checksums.py</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/print_folder_contents.py" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/print_folder_contents.py</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/style.css" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/style.css</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_1.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_1.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_2.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_2.html</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_2_karbytes_a_detailed_reading_%5Bgenerated_by_chatgpt_13december2026%5D.md" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_2_karbytes_a_detailed_reading_%5Bgenerated_by_chatgpt_13december2026%5D.md</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_3.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_3.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_4.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_4.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_5.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_5.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_6.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_6.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_7.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_7.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_8.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_8.html</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p0.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p0.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p1.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p1.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p10.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p10.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p2.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p2.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p3.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p3.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p4.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p4.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p5.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p5.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p6.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p6.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p7.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p7.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p8.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p8.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p9.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_01december2026_p9.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p0.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p0.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p1.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p1.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p2.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p2.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p3.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p3.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p4.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p4.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p5.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p5.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p6.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p6.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p7.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_04december2026_p7.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p0.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p0.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p1.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p1.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p10.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p10.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p11.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p11.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p12.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p12.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p13.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p13.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p14.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p14.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p15.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p15.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p16.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p16.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p17.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p17.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p18.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p18.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p19.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p19.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p2.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p2.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p20.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p20.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p21.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p21.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p22.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p22.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p23.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p23.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p24.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p24.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p3.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p3.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p4.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p4.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p5.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p5.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p6.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p6.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p7.mp4" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p7.mp4</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p8.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p8.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p9.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p9.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_07december2026_p0.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_07december2026_p0.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_07december2026_p1.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_07december2026_p1.jpg</a></p>
+
+<p><a style="background: #000000;color: #ff9000" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_07december2026_p2.jpg" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_07december2026_p2.jpg</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_chatgpt_karbytes_11december2026_a0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_chatgpt_karbytes_11december2026_a0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_chatgpt_karbytes_11december2026_a1.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_chatgpt_karbytes_11december2026_a1.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_chatgpt_karbytes_14december2026_a0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_chatgpt_karbytes_14december2026_a0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_05december2026_a0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_05december2026_a0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_10december2026_a0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_10december2026_a0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_12december2026_a0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_12december2026_a0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_12december2026_a1.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_12december2026_a1.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_13december2026_a0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_13december2026_a0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_13december2026_a1.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_journal_karbytes_13december2026_a1.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_social_media_posts_koep84.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_social_media_posts_koep84.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_0.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_1.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_1.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_2.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_2.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_index.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_index.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_mdisc_karbytes2026_10.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_mdisc_karbytes2026_10.html</a></p>
+
+<p><a style="background: #000000;color: #00ff00" href="https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_mdisc_karbytes2027_0.html" target="_blank" rel="noopener">https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/unlisted_web_page_mdisc_karbytes2027_0.html</a></p>
+
+[end preformatted_text]
+
+//-------------
