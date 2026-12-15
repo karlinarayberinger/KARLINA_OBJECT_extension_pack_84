@@ -22,7 +22,7 @@ file_6: karbytes_wayback_machine_saves_precision_batches-main.zip // SHA-256: fc
 
 file_7: karbytes_basement_57-main.zip // SHA-256: 878f61610d54739bc55ff9c369ba7344a5be3523c84d30bcbc1ca2dd58c6b4bd
 
-file_8: KARLINA_OBJECT_extension_pack_84-main.zip // SHA-256: f7e64f2cbb3aff5ec86ec2ddf1873a394d034ade27fed2b6cfa5b2ddcb45959b
+file_8: KARLINA_OBJECT_extension_pack_84-main.zip // SHA-256: a945a1e8335ce3db04f703e71b9b0571084d9d79806967b804abefbea31053b2
 
 file_9: KARBYTES_BLOG_APPS_github_hosted_website-main.zip // SHA-256: 8444386ea8ba6819723a94f9c735fb5a547dda5e80fb4a46d4ac94bf93a253b4
 
