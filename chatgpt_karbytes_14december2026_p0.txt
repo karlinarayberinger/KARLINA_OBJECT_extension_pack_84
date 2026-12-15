@@ -12,6 +12,8 @@ relevant_web_page: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension
 
 relevant_web_page: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_journal_karbytes_07november2026_a1.html
 
+relevant_web_page: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/unlisted_web_page_chatgpt_karbytes_14december2026_a0.html
+
 * * *
 
 karbytes:
