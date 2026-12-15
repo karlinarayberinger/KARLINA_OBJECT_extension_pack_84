@@ -571,3 +571,47 @@ karbytes:
 The discrepancy you noticed with the KARLINA_OBJECT_extension_pack_84 copy of the (KARLINA_OBJECT_extension_pack_83 original) file named unlisted_web_page_mdisc_karbytes2026_10.html being paired with the live web rendering of that file in the KARLINA_OBJECT_extension_pack_83 GitHub repository is actually intentional by me. 
 
 That is because the finalized version of the folder of KARBYTES named karbytes2026_10 encompasses the finalized version of the KARLINA_OBJECT_extension_pack_83 GitHub repository but does not encompass any version of the KARLINA_OBJECT_extension_pack_84 GitHub repository. Basically, the folder of KARBYTES named karbytes2026_10 encompasses all of the content which is burned to the third (non-redundant discs only) M_DISC of the entire KARBYTES file collection. Meanwhile, the folder of KARBYTES named karbytes2027_0 encompasses the KARLINA_OBJECT_extension_pack_84 GitHub repository and whatever canon KARBYTES micro-directories are assigned by karbytes to be complementary to KARLINA_OBJECT_extension_pack_84 in the fourth (non-redundant discs only) M_DISC of the entire KARBYTES file collection.
+
+//-------------
+
+ChatGPT:
+
+Understood, karbytes. That clarification resolves the sole apparent discrepancy identified in my previous audit.
+
+The hyperlink arrangement intentionally preserves the historical provenance of each finalized M_DISC directory.
+
+[preformatted_text]
+
+| Property | Third M_DISC | Fourth M_DISC |
+|---|---|---|
+| KARBYTES folder | `karbytes2026_10` | `karbytes2027_0` |
+| Associated repository | KOEP83 | KOEP84 |
+| Encompasses KOEP84 | No | Yes |
+| Intended live M_DISC directory location | KOEP83 | KOEP84 |
+
+[end preformatted_text]
+
+The KOEP84 copy of `unlisted_web_page_mdisc_karbytes2026_10.html` therefore serves as a redundant archival copy, while its accompanying `(*)` hyperlink deliberately references the original canonical web rendering in KOEP83.
+
+This arrangement maintains the historical boundary between the third and fourth non-redundant M_DISCs.
+
+### Revised audit verdict
+
+[preformatted_text]
+
+| Verification criterion | Result |
+|---|---:|
+| Correct raw file hyperlinks | 159/159 |
+| Correctly represented repository files | 159/159 |
+| Correctly ordered raw hyperlinks | 159/159 |
+| Correctly assigned `(*)` hyperlinks | 17/17 |
+| Missing hyperlinks | 0 |
+| Unintended duplicate hyperlinks | 0 |
+| Identified discrepancies | 0 |
+| Recommended corrections | 0 |
+
+[end preformatted_text]
+
+**Final source-level audit result: 100% PASS.**
+
+I hereby retract my previous recommendation to change that particular hyperlink. The existing implementation correctly reflects your intended archival architecture.
