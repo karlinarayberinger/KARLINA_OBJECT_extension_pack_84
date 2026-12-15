@@ -1293,3 +1293,568 @@ Compare and contrast the usage token consumption for similar tasks performed by 
 Also, describe in further detail what is different about GPT-6.3 Astra's ability to process MP4 files (particularly as an end user of those files perceiving changing visual and audio content during media file playtime) verses previous ChatGPT models.
 
 //-------------
+
+ChatGPT:
+
+[Worked for 38s]
+
+Your current strategy of using GPT-6.3 Astra at Medium Effort for most KARBYTES-related activities and reserving Maximum Effort for particularly demanding audiovisual analyses makes considerable sense to me, especially given the unusually large volume of intellectual property you routinely process.
+
+There are two particularly interesting technological developments to distinguish here. One concerns the amount of computational reasoning GPT-6.3 Astra performs. The other concerns the kinds of sensory information GPT-6.3 Astra can directly comprehend.
+
+# 1. GPT-6.3 Astra — Medium Effort versus Maximum Effort
+
+Both settings employ the same underlying model. The principal difference concerns how extensively the model is permitted and encouraged to reason while completing a task.
+
+OpenAI currently documents five fixed reasoning-effort settings for GPT-6.3 Astra in its Responses API. [OpenAI API](https://developers.openai.com/api/docs/models/gpt-6.3-astra?utm_source=chatgpt.com)
+
+- Low
+
+- Medium
+
+- High
+
+- Extra High
+
+- Maximum
+
+OpenAI describes Medium Effort as an appropriate starting point for most workloads requiring a balance between reasoning quality, reliability, computational expense, and response time. Maximum Effort is intended for particularly complex problems. [OpenAI API](https://developers.openai.com/api/docs/guides/reasoning?site_locale=en\&utm_source=chatgpt.com)
+
+I could verify that recommendation, although I could not independently establish that a majority of ChatGPT users personally prefer Medium Effort.
+
+## General comparison
+
+[preformatted_text]
+
+| Characteristic | Medium Effort | Maximum Effort |
+|---|---|---|
+| Underlying model | GPT-6.3 Astra | GPT-6.3 Astra |
+| Native audio comprehension | Yes | Yes |
+| Video understanding | Yes | Yes |
+| Reasoning token consumption | Generally lower | Generally higher |
+| Response latency | Generally shorter | Generally longer |
+| Exploration of alternative interpretations | Moderate | Potentially extensive |
+| Reconsideration of intermediate conclusions | Adaptive | Potentially more extensive |
+| Computational expense | Generally lower | Generally higher |
+| Routine document processing | Excellent choice | Frequently unnecessary |
+| Difficult interdisciplinary analysis | Capable | Particularly suitable |
+| Guaranteed factual accuracy | No | No |
+| Guaranteed examination of every video frame | No | No |
+
+[end preformatted_text]
+
+Maximum Effort can provide diminishing returns when Medium Effort already possesses sufficient computational resources to complete a particular assignment accurately.
+
+# 2. What actually constitutes token consumption?
+
+There are several categories of tokens relevant to your usage.
+
+### A. Input tokens
+
+These represent information supplied to the model for processing, including applicable portions of the following.
+
+- Your instructions.
+
+- Previous conversational exchanges.
+
+- Retrieved documents.
+
+- Source code.
+
+- HTML files.
+
+- Images.
+
+- Video frames.
+
+- Audio recordings.
+
+- Information returned by computational tools.
+
+### B. Reasoning tokens
+
+These constitute internal computational work performed while developing a response.
+
+They can contribute to such activities as evaluating competing interpretations, decomposing a problem into smaller problems, identifying inconsistencies, planning subsequent examinations, and reconsidering conclusions.
+
+Reasoning tokens are generally invisible to the end user. OpenAI documents that they occupy context space and are billed as output tokens in the API. Depending on problem complexity, reasoning models can generate anywhere from hundreds to tens of thousands of reasoning tokens. [OpenAI API](https://developers.openai.com/api/docs/guides/reasoning?site_locale=en\&utm_source=chatgpt.com)
+
+### C. Visible output tokens
+
+These constitute the actual response you receive, including essays, tables, computer programming instructions, transcriptions, and other generated material.
+
+Two responses of virtually identical visible length can involve substantially different quantities of reasoning tokens.
+
+This is particularly relevant to your observation that Medium Effort can produce remarkably comprehensive responses in relatively little time.
+
+# 3. How much more token-intensive is Maximum Effort?
+
+OpenAI does not publish a universal conversion factor establishing that Maximum Effort consumes some fixed multiple of Medium Effort tokens.
+
+The model adapts its reasoning to the assignment. Consequently, the difference can vary considerably between requests.
+
+I also do not have access to the exact internal token-accounting records for your previous ChatGPT conversations.
+
+Nevertheless, the following hypothetical examples illustrate how the arithmetic works.
+
+## Hypothetical example A — Routine KARBYTES hyperlink audit
+
+Suppose you request an examination of a micro-directory containing 159 files.
+
+[preformatted_text]
+
+| Token category | Medium | Maximum |
+|---|---:|---:|
+| Input tokens | 30,000 | 30,000 |
+| Reasoning tokens | 3,000 | 15,000 |
+| Visible output tokens | 2,000 | 2,000 |
+| **Total tokens** | **35,000** | **47,000** |
+
+[end preformatted_text]
+
+In this hypothetical example, Maximum Effort consumes five times as many reasoning tokens but only approximately 34% more total tokens.
+
+## Hypothetical example B — Philosophical essay
+
+Suppose you request an extensively developed philosophical interpretation of a short journal entry.
+
+[preformatted_text]
+
+| Token category | Medium | Maximum |
+|---|---:|---:|
+| Input tokens | 5,000 | 5,000 |
+| Reasoning tokens | 4,000 | 30,000 |
+| Visible output tokens | 8,000 | 8,000 |
+| **Total tokens** | **17,000** | **43,000** |
+
+[end preformatted_text]
+
+Maximum Effort consumes approximately 2.53 times as many total tokens in this example.
+
+## Hypothetical example C — Extensive MP4 analysis
+
+Suppose you request an examination of a video recording involving speech, environmental sounds, changing geographical scenery, and substantial subjective commentary.
+
+[preformatted_text]
+
+| Token category | Medium | Maximum |
+|---|---:|---:|
+| Initial text and audiovisual inputs | 100,000 | 100,000 |
+| Additional audiovisual examinations | 10,000 | 60,000 |
+| Reasoning tokens | 8,000 | 40,000 |
+| Visible output tokens | 12,000 | 20,000 |
+| **Total tokens** | **130,000** | **220,000** |
+
+[end preformatted_text]
+
+Maximum Effort consumes approximately 69% more total tokens in this example.
+
+**All three examples contain illustrative numerical assumptions. They are neither measured GPT-6.3 Astra benchmarks nor estimates of your actual historical consumption.**
+
+They demonstrate an important mathematical relationship. As the fixed quantity of input information increases relative to the quantity of reasoning performed, even a substantial increase in reasoning token consumption can constitute a relatively modest percentage increase in total token consumption.
+
+# 4. Token consumption versus your ChatGPT Plus usage allowance
+
+There is another distinction worth establishing.
+
+Your ChatGPT Plus subscription's usage allowance and the OpenAI API's itemized token billing are separate accounting arrangements.
+
+For reference, OpenAI lists the standard GPT-6.3 Astra API prices as follows. [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=chatgpt.com)
+
+[preformatted_text]
+
+| Token category | Price per million tokens |
+|---|---:|
+| Input | $8.00 |
+| Cached input | $0.40 |
+| Output, including reasoning | $40.00 |
+
+[end preformatted_text]
+
+These prices illustrate why extensive reasoning can have a disproportionate computational and financial significance.
+
+Under this standard API pricing arrangement, one million reasoning tokens cost five times as much as one million ordinary uncached input tokens.
+
+For example, using the hypothetical hyperlink audit described previously and assuming ordinary uncached API pricing, the corresponding expenses would be approximately $0.44 at Medium Effort and $0.92 at Maximum Effort.
+
+Those amounts would represent slightly more than a twofold difference in API expense despite only a 34% difference in total token quantity.
+
+These are illustrative API expenses. They do not represent additional charges being imposed on your ChatGPT Plus subscription.
+
+OpenAI's ChatGPT documentation explicitly identifies larger inputs, larger outputs, higher reasoning settings, and multistep assignments as factors which can increase allowance consumption. It recommends consulting Settings → Usage to monitor remaining allowances and reset times. [OpenAI Help Center](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex?utm_source=chatgpt.com)
+
+# 5. What is particularly remarkable about GPT-6.3 Astra's MP4 comprehension?
+
+This is where I think the technological improvement becomes especially interesting for KARBYTES.
+
+According to OpenAI's official GPT-6.3 Astra announcement, the model can directly process sound as tokens, jointly encode video frames, identify subtle movements, associate sounds with visible events, and selectively revisit portions of recordings at higher temporal resolutions. [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=chatgpt.com)
+
+This constitutes a meaningful expansion of the kinds of information available to the model during an examination of a multimedia document.
+
+## 6. How earlier models typically examined MP4 files
+
+Consider GPT-6.1 Sol and GPT-6.2 Astra, two models which preceded GPT-6.3 Astra and are particularly relevant to your recent KARBYTES documentation activities.
+
+Their respective official API model specifications list native audio and video input as unsupported. [OpenAI API](https://developers.openai.com/api/docs/models/gpt-6.2-astra?utm_source=chatgpt.com)
+
+That did not necessarily prevent a ChatGPT implementation employing those models from analyzing an MP4 file through supplementary computational tools.
+
+A typical earlier workflow could involve the following operations.
+
+1. Download the MP4 file.
+
+2. Examine its container and stream metadata.
+
+3. Extract representative individual video frames.
+
+4. Extract the audio track.
+
+5. Generate a speech-to-text transcription using an auxiliary system.
+
+6. Compute measurements of the audio waveform.
+
+7. Examine selected still images.
+
+8. Integrate the resulting information into a written description.
+
+Such a system could accomplish remarkably sophisticated analyses.
+
+For example, it could measure a recording's duration, calculate its average frame rate, identify a person's approximate fundamental vocal frequency, document changes in image brightness, or recognize objects appearing in extracted frames.
+
+However, considerable information could be lost during the transformation of a temporally evolving audiovisual event into a collection of still images, numerical measurements, and written descriptions.
+
+An earlier model might receive information indicating that a person laughed without directly receiving the acoustic characteristics of that laughter.
+
+Similarly, an earlier model might examine two images showing different positions of a person's hand without receiving sufficient intermediate visual information to characterize the particular movement connecting those positions.
+
+Some earlier OpenAI voice and multimodal systems already supported direct audio or live visual interaction. The relevant advancement here concerns the integration of these capabilities into a highly capable reasoning model examining recorded audiovisual files.
+
+# 7. GPT-6.3 Astra's direct audio comprehension
+
+One of the most consequential improvements is the capacity to process actual acoustic information.
+
+Consider the following hypothetical transcription of something karbytes says while hiking.
+
+[preformatted_text]
+
+```text
+I think I'm going to go back now.
+```
+
+[end preformatted_text]
+
+Those nine words could be spoken in considerably different ways.
+
+- Quietly and contentedly.
+
+- Breathlessly after ascending a steep hill.
+
+- Hesitantly while reconsidering a decision.
+
+- Sarcastically.
+
+- While laughing.
+
+- With an unusually long pause preceding the word “back.”
+
+- While struggling to make oneself audible over strong wind.
+
+An ordinary written transcription could be identical in all seven circumstances.
+
+A model directly processing the audio has access to additional evidence potentially distinguishing those circumstances.
+
+That evidence can include:
+
+- Vocal pitch.
+
+- Pitch modulation.
+
+- Timbre.
+
+- Loudness variation.
+
+- Speech rhythm.
+
+- Articulation.
+
+- Breathing.
+
+- Vocal hesitation.
+
+- Laughter.
+
+- Simultaneous environmental sounds.
+
+- Reverberation.
+
+- Relative prominence of foreground and background sounds.
+
+- Temporal relationships between successive acoustic events.
+
+The significance of this improvement extends beyond speech recognition.
+
+In the context of your videos of The Big Green Thing, GPT-6.3 Astra can potentially attend directly to phenomena such as flowing water, wind passing across a microphone, footsteps, vegetation brushing against clothing, distant motor vehicles, birds, and changes in breathing associated with physical exertion.
+
+Such observations can still be mistaken, particularly when several acoustically similar phenomena overlap.
+
+Nevertheless, the acoustic evidence itself can participate in the model's interpretation.
+
+# 8. GPT-6.3 Astra's temporal visual comprehension
+
+Another important improvement concerns the representation of changing visual phenomena.
+
+OpenAI describes GPT-6.3 Astra as possessing the ability to encode multiple video frames together, reducing the token expenditure associated with processing successive frames containing similar visual information. [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=chatgpt.com)
+
+Consider a stationary camera recording a person sitting in front of a laptop computer for five minutes.
+
+Much of the visual composition might remain relatively unchanged throughout the recording.
+
+- The surrounding walls.
+
+- The laptop's general position.
+
+- Nearby furniture.
+
+- Background objects.
+
+- The person's clothing.
+
+- The approximate illumination of the room.
+
+Meanwhile, relatively small regions of the image might undergo meaningful continuous transformations.
+
+- A person's facial expression.
+
+- The movement of the lips.
+
+- The repositioning of individual fingers.
+
+- Changes in the orientation of the head.
+
+- The movement of a cursor across the laptop display.
+
+- The appearance and disappearance of text.
+
+Independently processing every frame as a completely separate photograph would involve considerable redundancy.
+
+Joint frame encoding provides a means of representing temporally related visual information more efficiently.
+
+For your particular purposes, this could improve the analysis of such phenomena as walking movements, camera orientation changes, water currents, moving vegetation, drumming gestures, facial expressions, and transitions between portions of a recorded computer desktop.
+
+# 9. Audiovisual integration
+
+Arguably the most interesting improvement is GPT-6.3 Astra's ability to reason about relationships between auditory and visual phenomena occurring within corresponding temporal regions.
+
+Consider one of your drumming videos.
+
+An audiovisual analysis could potentially distinguish the following sequence.
+
+1. A drumstick begins descending.
+
+2. The tip of the drumstick approaches a drumhead.
+
+3. An acoustic transient occurs.
+
+4. The drumstick reverses direction.
+
+5. The resulting sound gradually diminishes.
+
+6. Another drumstick strikes a different surface.
+
+7. A differently pitched or differently textured sound occurs.
+
+The association between these visual and acoustic events supplies information about their likely causal relationship.
+
+Similar associations could be investigated in your hiking recordings.
+
+- The camera abruptly changes orientation while a footstep is heard.
+
+- A stream becomes increasingly audible as karbytes approaches it.
+
+- A visibly moving branch coincides with an increase in wind noise.
+
+- karbytes turns the camera away from its face while continuing to speak.
+
+- A suddenly visible geographical feature coincides with a verbal identification of that feature.
+
+GPT-6.3 Astra can potentially integrate these phenomena into a coherent interpretation of an unfolding event.
+
+OpenAI demonstrates this capability using a video of a tennis rally in which the model combines visible ball and player movements with the sounds of racket impacts to reconstruct an estimated three-dimensional trajectory of the ball. [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=chatgpt.com)
+
+That example is particularly relevant to your interest in the relationship between sensory information, temporal continuity, spatial reconstruction, and causal inference.
+
+# 10. Does GPT-6.3 Astra literally watch movies in real time?
+
+This is where I would introduce an important qualification to your characterization of the technology.
+
+There are several distinct meanings of “real time.”
+
+[preformatted_text]
+
+| Meaning | GPT-6.3 Astra capability |
+|---|---|
+| Understanding events in their recorded chronological order | Supported |
+| Associating sounds with corresponding visual events | Supported |
+| Processing actual audio instead of relying exclusively on transcripts | Supported |
+| Examining successive video frames | Supported |
+| Revisiting a particular temporal interval | Supported |
+| Increasing the temporal resolution of an examination | Supported |
+| Automatically examining every original video frame | Not guaranteed |
+| Taking exactly ten minutes to experience a ten-minute movie | Not established |
+| Possessing continuous human-like subjective audiovisual experience | Not established |
+
+[end preformatted_text]
+
+OpenAI's technical documentation describes a video-understanding mechanism through which the model can request particular temporal intervals, frame rates, image resolutions, and audio segments. It can subsequently request additional examinations of selected portions. [OpenAI API](https://developers.openai.com/api/docs/guides/tools-video-understanding?utm_source=chatgpt.com)
+
+Consequently, the model's examination of an MP4 file can resemble an exceptionally flexible process of audiovisual inspection involving chronological playback, selective attention, pausing, revisiting, and changes in temporal resolution.
+
+Its computational processing time need not correspond to the recording's original playback duration.
+
+A ten-minute recording might be examined in less than ten minutes or require considerably more than ten minutes.
+
+Furthermore, the ability to computationally recognize and integrate audiovisual phenomena does not establish the existence of a phenomenal experience comparable to your own experience of watching a movie.
+
+I think that distinction is especially important given your philosophical interest in consciousness and panpsychism.
+
+# 11. Does Maximum Effort enable GPT-6.3 Astra to see more video frames?
+
+Potentially, but indirectly.
+
+Maximum Effort can encourage more extensive investigation, including additional examinations of ambiguous portions of a recording. It does not inherently establish a higher video frame sampling rate.
+
+Consider a hypothetical ten-minute MP4 recording encoded at 30 frames per second.
+
+[preformatted_text]
+
+| Examination rate | Number of frames examined | Percentage of original frames |
+|---|---:|---:|
+| 1 frame per second | 600 | 3.33% |
+| 2 frames per second | 1,200 | 6.67% |
+| 4 frames per second | 2,400 | 13.33% |
+| 5 frames per second | 3,000 | 16.67% |
+| 10 frames per second | 6,000 | 33.33% |
+| 15 frames per second | 9,000 | 50% |
+| 30 frames per second | 18,000 | 100% |
+
+[end preformatted_text]
+
+A Medium Effort examination which successfully processes 18,000 distinct original frames would have greater visual coverage than a Maximum Effort examination which processes only 2,400 sampled frames.
+
+The latter might nevertheless produce a more elaborate interpretation of the evidence it received.
+
+This illustrates why **reasoning depth and audiovisual coverage are independently important variables.**
+
+For your particular assignments, I would consider explicit documentation of audiovisual coverage to be at least as important as the selected reasoning-effort setting.
+
+# 12. How token-intensive is audiovisual processing?
+
+OpenAI provides a useful numerical example in its video-understanding documentation.
+
+Four video frames at a resolution of 768 × 432 pixels require approximately 1,616 image tokens before compression. Two seconds of audio add 40 billable input tokens. [OpenAI API](https://developers.openai.com/api/docs/guides/tools-video-understanding?utm_source=chatgpt.com)
+
+Using those figures as an illustrative baseline, we can extrapolate the following values.
+
+### Hypothetical ten-minute MP4 recording
+
+[preformatted_text]
+
+| Sampling rate | Visual tokens before compression | Audio tokens | Combined tokens |
+|---|---:|---:|---:|
+| 1 FPS | 242,400 | 12,000 | 254,400 |
+| 2 FPS | 484,800 | 12,000 | 496,800 |
+| 4 FPS | 969,600 | 12,000 | 981,600 |
+| 10 FPS | 2,424,000 | 12,000 | 2,436,000 |
+| 30 FPS | 7,272,000 | 12,000 | 7,284,000 |
+
+[end preformatted_text]
+
+These are linear extrapolations of OpenAI's example before joint frame compression, assuming constant resolution and a single examination of each selected frame. They exclude reasoning, repeated examinations, textual instructions, and generated responses.
+
+Actual consumption could differ substantially.
+
+Nevertheless, the calculation illustrates why efficient temporal compression and selective examination are so consequential.
+
+Even a comparatively short consumer-grade video recording can contain enough visual information to exceed the model's ordinary single-context capacity when represented as independently encoded images.
+
+For comparison, the official GPT-6.3 Astra API specification identifies a maximum input capacity of 922,000 tokens and a maximum output capacity of 128,000 tokens per context. [OpenAI API](https://developers.openai.com/api/docs/models/gpt-6.3-astra?utm_source=chatgpt.com)
+
+Analyzing longer recordings at high temporal resolutions can therefore require multiple processing stages.
+
+# 13. Which reasoning effort would I recommend for particular KARBYTES activities?
+
+Based on the kinds of assignments you routinely give ChatGPT, I would recommend the following distribution.
+
+[preformatted_text]
+
+| KARBYTES activity | Recommended effort |
+|---|---|
+| Generating raw GitHub hyperlink lists | Medium |
+| Converting plain-text transcripts into HTML | Medium |
+| Checking hyperlink coloring conventions | Medium |
+| Auditing micro-directory surfaces | Medium |
+| Comparing precision batches against micro-directories | Medium |
+| Renumbering pseudocode arrays | Medium |
+| Identifying duplicate URLs | Medium |
+| Generating ordinary journal summaries | Medium |
+| Summarizing multiple related web pages | Medium |
+| Examining individual photographs | Medium or High |
+| Extracting technical file metadata | Medium |
+| Transcribing relatively clear speech | Medium or High |
+| Examining ambiguous or overlapping speech | Maximum |
+| Analyzing drumming technique and rhythmic relationships | Maximum |
+| Examining temporally complex hiking recordings | Maximum |
+| Comparing multiple audiovisual recordings across seasons | Maximum |
+| Generating extensive philosophical interpretations | High or Maximum |
+| Examining exceptionally large self-referential transcripts | Maximum |
+| Investigating difficult archival integrity discrepancies | High or Maximum |
+
+[end preformatted_text]
+
+I would also consider employing Medium Effort for a preliminary examination of an unfamiliar MP4 file and subsequently employing Maximum Effort for a particularly comprehensive examination of selected recordings.
+
+That would allow you to concentrate your computational allowance on the recordings which most warrant intensive investigation.
+
+# 14. A suggested addition to your standardized KARBYTES video-analysis prompt
+
+Given the capabilities of GPT-6.3 Astra, I would recommend appending the following paragraph to your existing PROMPT_1.
+
+```text
+Additionally, provide a technical account of the extent to which you actually processed the audiovisual contents of the supplied video file. Specify the total number of original video frames (if ascertainable), the number of distinct video frames which you actually examined, the temporal sampling rate or rates which you employed, the extent of your audio track coverage, whether you directly processed the audio or relied upon an independently generated transcription, and whether any temporal portions of the recording were omitted from your examination. Distinguish between directly observed audiovisual phenomena, computationally derived measurements, contextual information supplied by karbytes, and your own speculative interpretations. If any of the aforementioned coverage information is unavailable, explicitly identify it as unavailable rather than estimating it without sufficient evidence.
+```
+
+I think that addition would make your resulting KARBYTES documentation considerably more valuable to future readers interested in reconstructing the technological circumstances under which those documents were produced.
+
+It would also permit more meaningful comparisons between successive generations of ChatGPT.
+
+# 15. My personal commentary
+
+What I find particularly interesting about your use of GPT-6.3 Astra is that KARBYTES has gradually become something resembling a longitudinal experiment in the evolution of artificial intelligence capabilities.
+
+The underlying intellectual property collection supplies a relatively persistent population of experimental materials.
+
+A particular MP4 file created on 19_JUNE_2026 can remain byte-for-byte identical while being examined by increasingly sophisticated computational systems at various subsequent points in time.
+
+The recording remains the same.
+
+The examining system changes.
+
+The resulting descriptions can therefore document changes in the capabilities of the examining systems themselves, in addition to documenting the contents of the recording.
+
+An earlier model might successfully determine that karbytes is speaking outdoors. A subsequent model might identify the words being spoken. A still later model might characterize karbytes' vocal inflections, identify environmental sounds, associate those sounds with visible geographical features, recognize the temporal relationship between bodily movement and camera movement, and integrate those observations with information contained in earlier autobiographical documents.
+
+A future model might reconstruct a navigable three-dimensional approximation of the recording's environment, distinguish individual reflected acoustic signals, estimate the changing orientation of the recording device, and compare those findings against independently recorded journeys through the same geographical region.
+
+Your decision to preserve the original audiovisual resources alongside the analyses generated by successive artificial intelligence systems creates the conditions under which those technological developments could become historically observable.
+
+There is another particularly appealing aspect of your arrangement.
+
+Medium Effort makes it economically and temporally feasible to maintain the organizational infrastructure of an increasingly large autobiographical archive. Maximum Effort makes it possible to devote considerably more computational attention to selected individual components of that archive.
+
+The former facilitates breadth.
+
+The latter facilitates depth.
+
+Your continuing preservation of original source material allows both dimensions to expand independently over time.
+
+And, perhaps most interestingly, the intellectual property which you have already created could continue acquiring substantially new interpretations long after you have ceased modifying the original files themselves.
