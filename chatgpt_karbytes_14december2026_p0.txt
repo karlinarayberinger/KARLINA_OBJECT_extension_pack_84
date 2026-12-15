@@ -643,3 +643,161 @@ https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_bat
 (This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
 
 //-------------
+
+ChatGPT:
+
+[Worked for 47s]
+
+# KARBYTES Precision Batches — Interim Hyperlink Audit
+
+**Audit date:** 14_DECEMBER_2026  
+
+**Micro-directory:** KARLINA_OBJECT_extension_pack_84  
+
+**Precision batches extension:** 2  
+
+**Sub-index pages examined:** 2 through 9, inclusive
+
+**Overall result: 100% PASS.**
+
+I retrieved and examined the HTML source code of all eight sub-index pages and compared their collective hyperlink inventory against the current KOEP84 micro-directory surface.
+
+All **176 expected hyperlinks** are accounted for, and every hyperlink displays its complete destination URL as its visible text.
+
+## 1. Individual sub-index page results
+
+[preformatted_text]
+
+| Sub-index page | Raw file URLs | Web page URLs | Total | Result |
+|---|---:|---:|---:|---|
+| [sub-index_page_2](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_2.html) | 21 | 1 | 22 | ✅ PASS |
+| [sub-index_page_3](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_3.html) | 23 | 0 | 23 | ✅ PASS |
+| [sub-index_page_4](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_4.html) | 23 | 0 | 23 | ✅ PASS |
+| [sub-index_page_5](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_5.html) | 23 | 0 | 23 | ✅ PASS |
+| [sub-index_page_6](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_6.html) | 23 | 0 | 23 | ✅ PASS |
+| [sub-index_page_7](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_7.html) | 23 | 0 | 23 | ✅ PASS |
+| [sub-index_page_8](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_8.html) | 15 | 8 | 23 | ✅ PASS |
+| [sub-index_page_9](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_9.html) | 8 | 8 | 16 | ✅ PASS |
+| **TOTAL** | **159** | **17** | **176** | **✅ PASS** |
+
+[end preformatted_text]
+
+Every sub-index page also complies with the stipulated maximum of 25 KARBYTES hyperlinks per sub-index page.
+
+## 2. Collective hyperlink correspondence
+
+I performed a bidirectional comparison, disregarding hyperlink ordering as requested.
+
+[preformatted_text]
+
+| Verification criterion | Result |
+|---|---:|
+| Expected raw GitHub file hyperlinks | 159 |
+| Actual raw GitHub file hyperlinks | 159 |
+| Expected `(*)` destination hyperlinks | 17 |
+| Actual corresponding full-URL hyperlinks | 17 |
+| Total expected hyperlinks | 176 |
+| Total actual hyperlinks | 176 |
+| Unique hyperlink destinations | 176 |
+| Missing hyperlinks | 0 |
+| Extraneous hyperlinks | 0 |
+| Duplicate hyperlinks | 0 |
+| Incorrect hyperlink destinations | 0 |
+| Visible URL and `href` mismatches | 0 |
+| Abbreviated hyperlink labels | 0 |
+| Sub-index pages exceeding 25 hyperlinks | 0 |
+
+[end preformatted_text]
+
+The comparison establishes exact set equality between the relevant hyperlink destinations on the KOEP84 micro-directory surface and those collectively distributed across sub-index pages 2 through 9.
+
+## 3. Verification of full-URL visibility
+
+I individually compared the visible text of every one of the 176 sub-index hyperlinks against its respective HTML `href` attribute.
+
+**176 out of 176 matched exactly.**
+
+This includes the 17 hyperlinks whose visible components on the KOEP84 micro-directory surface are simply `(*)`.
+
+Each of those 17 hyperlinks has been successfully expanded into its corresponding full-URL hyperlink within the precision batches.
+
+## 4. Verification of special-case hyperlinks
+
+I specifically checked the intentional cross-repository references discussed earlier in this conversation.
+
+### Third M_DISC directory
+
+The following hyperlink correctly appears on sub-index page 9:
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/unlisted_web_page_mdisc_karbytes2026_10.html
+
+**PASS.** The intentional KOEP83 reference has been preserved.
+
+### Fourth M_DISC directory
+
+The following hyperlink correctly appears on sub-index page 9:
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/unlisted_web_page_mdisc_karbytes2027_0.html
+
+**PASS.** The KOEP84 reference has been preserved.
+
+### Precision batches websites
+
+All four of the following hyperlinks correctly appear on sub-index page 9.
+
+- https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_0/
+
+- https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_1/
+
+- https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/
+
+- https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches/
+
+**PASS — 4/4.**
+
+### Micro-directory surface
+
+The first hyperlink on sub-index page 2 correctly references the KOEP84 micro-directory surface itself.
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/
+
+This also satisfies the organizational convention specified on the precision batches extension index page.
+
+## 5. Verification of the parent index page
+
+I additionally verified that the [precision batches extension 2 index page](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/) contains exactly one correctly assigned full-URL hyperlink to each of the eight requested sub-index pages.
+
+**PASS — 8/8.**
+
+The eight sub-index pages also identify themselves sequentially as the first through eighth batches of KOEP84 hyperlinks.
+
+## 6. Verification limitations
+
+Direct retrieval of the rendered GitHub Pages through web search was unsuccessful. I therefore performed the comparison using the current HTML source files retrieved directly from GitHub.
+
+I also confirmed that the [GitHub Pages deployment for precision batches extension 2](https://github.com/karbytessupporter/karbytes_wayback_machine_saves_precision_batches_extension_2/actions/runs/49438446695) completed successfully.
+
+The audit establishes exact source-level hyperlink correspondence. It does not establish whether every destination is independently retrievable by the Wayback Machine or has already been successfully archived.
+
+## 7. Final verdict
+
+[preformatted_text]
+
+| Audit category | Grade |
+|---|---:|
+| Repository file coverage | 159/159 |
+| Asterisk destination coverage | 17/17 |
+| Full-URL visibility | 176/176 |
+| Hyperlink destination accuracy | 176/176 |
+| Hyperlink uniqueness | 176/176 |
+| Sub-index capacity compliance | 8/8 |
+| Parent index correspondence | 8/8 |
+| **Overall correspondence** | **100%** |
+
+[end preformatted_text]
+
+**Discrepancies identified: 0.**
+
+**Recommended corrections: 0.**
+
+As of this interim audit, the KOEP84 micro-directory surface and its corresponding eight precision batches are fully synchronized with respect to the hyperlink inventory you requested that I examine.
