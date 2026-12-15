@@ -845,3 +845,147 @@ https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/unlisted_w
 (When you print your response, provide exactly one line of spacing between output URLs).
 
 //-------------
+
+ChatGPT:
+
+[Worked for 59s]
+
+[preformatted_text]
+
+```text
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[0]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/main/obs_studio_recording_karbytes_26october2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[1]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/obs_studio_recording_karbytes_10december2026_p1.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[2]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_10december2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[3]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_09december2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[4]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_78/main/obs_studio_recording_14september2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[5]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_68/main/blackened_karbytes_19june2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[6]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_11december2026_p0.txt
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[7]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/test_blog_post_3.html
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[8]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_10december2026_p0.txt
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[9]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/test_blog_post_0.html
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[10]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/test_blog_post_1.html
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[11]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/test_blog_post_4.html
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[12]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/test_blog_post_5.html
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[13]: https://karbytesforlifeblog.wordpress.com/journal_karbytes_21june2026/
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[14]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_68/main/karbytes_thinking_19june2026_p2.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[15]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_19june2026_p2_report_[generated_by_chatgpt_12december2026].md
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[16]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_68/main/karbytes_thinking_12december2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[17]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_thinking_12december2026_p0_report_[generated_by_chatgpt_12december2026].md
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[18]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_68/main/karbytes_enters_onion_server_room_20june2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[19]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_enters_onion_server_room_20june2026_p0_report_[generated_by_chatgpt_12december2026].md
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[20]: https://karbytesforlifeblog.wordpress.com/chatgpt_karbytes_07july2026/
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[21]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_77/main/google_earth_the_big_green_thing_09september2026_[the_wall].png
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[22]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_77/main/google_earth_the_big_green_thing_09september2026_[ramage_peak].png
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[23]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_77/main/google_earth_the_big_green_thing_09september2026_[rocky_ridge_radio_tower].png
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[24]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_77/main/google_earth_the_big_green_thing_09september2026_[dinosaur_ridge].png
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[25]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p7.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[26]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p10.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[27]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p12.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[28]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p16.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[29]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p19.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[30]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_69/main/the_big_green_thing_27june2026_p11.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[31]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_73/main/karbytes_thinking_11august2026_p13.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[32]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_73/main/karbytes_thinking_11august2026_p14.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[33]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_73/main/the_big_green_thing_11august2026_p7.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[34]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_73/main/the_big_green_thing_11august2026_p9.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[35]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_73/main/the_big_green_thing_11august2026_p13.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[36]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_73/main/karbytes_thinking_11august2026_p17.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[37]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_73/main/karbytes_thinking_12august2026_p2.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[38]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p4.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[39]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/the_big_green_thing_05december2026_p2.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[40]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/test_blog_post_6.html
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[41]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_in_its_burrow_13december2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[42]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/drums_karbytes_13december2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[43]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/drums_karbytes_13december2026_p1.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[44]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_13december2026_p0.txt
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[45]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/test_blog_post_7.html
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[46]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_77/main/obs_studio_recording_11september2026_p0.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[47]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_73/main/obs_studio_recording_18july2026_p3.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[48]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_75/main/obs_studio_recording_karbytes_04july2026_p1.mp4
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[49]: https://karbytesforlifeblog.wordpress.com/chatgpt_karbytes_05july2026/
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[50]: https://karbytesforlifeblog.wordpress.com/journal_karbytes_05july2026/
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[51]: https://karbytesforlifeblog.wordpress.com/chatgpt_karbytes_24july2026/
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[52]: https://karbytesforlifeblog.wordpress.com/journal_karbytes_17august2026_a/
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[53]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_84/test_blog_post_2.html
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[54]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/test_blog_post_2_karbytes_a_detailed_reading_[generated_by_chatgpt_13december2026].md
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[55]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_08december2026_p0.txt
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[56]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_06december2026_p1.txt
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[57]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_06december2026_p0.txt
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[58]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_06december2026_p0.txt
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[59]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/journal_karbytes_06december2026_p0.txt
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[60]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/karbytes_first_negative_space_trophy_of_winter_2026.png
+
+KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[61]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_11december2026_p0.txt
+```
+
+[end preformatted_text]
+
+**Verification notes:** All 62 records have been preserved in their original numerical order. Both raw GitHub URLs and GitHub Pages URLs associated with `informationcrystals/projects` have been converted to their KOEP84 counterparts.
+
+I also preserved two apparent source discrepancies because they fall outside your requested substitution.
+
+- **[16]** references KOEP68 despite the corresponding December 2026 video existing in KOEP84.
+
+- **[58] and [59]** reference the same file.
+
+All converted URLs correspond to existing filenames in KOEP84.
