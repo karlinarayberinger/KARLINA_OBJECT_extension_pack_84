@@ -1127,3 +1127,17 @@ KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[59]: https:/
 KARBYTES.chatgpt_karbytes_11december2026_p0.relevant_KARBYTES_files[60]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_11december2026_p0.txt
 
 [end preformatted_text]
+
+//-------------
+
+karbytes:
+
+Right now this conversation's official transcript (according to KARBYTES and inside of KARBYTES) is documented as the plain-text file at the following Uniform Resource Locator:
+
+https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_84/main/chatgpt_karbytes_14december2026_p0.txt
+
+Inside of that file (below the meta data header at the top of the file and above the actual conversation transcript) is a list of relevant_web_page URLs.
+
+What I would like you to do now is generate a summary for each of those URLs (such that each summary is plain-text only and between one and eight paragraphs in length).
+
+//-------------
